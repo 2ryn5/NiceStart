@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".MainActivity">
+    tools:context=".Login">
 
     <ImageView
         android:id="@+id/logo"
@@ -51,7 +51,7 @@
         android:layout_height="wrap_content"
         android:alpha="0.6"
         android:background="@color/white"
-        android:hint="username"
+        android:hint="password"
         android:inputType="textPassword"
         android:maxLines="1"></EditText>
 

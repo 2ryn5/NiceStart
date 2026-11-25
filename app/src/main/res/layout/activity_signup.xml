@@ -7,6 +7,21 @@
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
     tools:context="com.Rezquellah.nicestart.Signup">
+    <ImageView
+        android:id="@+id/girl"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/hipman"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.5"
+        android:background="@drawable/gradient">
+
+    </View>
+
 
     <ImageView
         android:id="@+id/logo"
@@ -51,7 +66,7 @@
             android:layout_height="wrap_content"
             android:alpha="0.6"
             android:background="@color/white"
-            android:hint="username"
+            android:hint="password"
             android:inputType="textPassword"
             android:maxLines="1"></EditText>
 
@@ -65,7 +80,7 @@
         app:layout_constraintEnd_toEndOf="@id/guideline3"
         app:layout_constraintStart_toStartOf="@id/guideline2"
         app:layout_constraintTop_toBottomOf="@id/til2"
-        app:startIconDrawable="@drawable/ic_planet">
+       >
 
         <EditText
             android:id="@+id/email"
@@ -82,12 +97,14 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+  
+
     <Button
         android:id="@+id/button"
         style="@style/myButton"
         android:layout_marginTop="68dp"
         android:onClick="openMain"
-        android:text="login"
+        android:text="signup"
         app:layout_constraintEnd_toEndOf="@id/guideline3"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="@id/guideline2"
@@ -98,7 +115,7 @@
         style="@style/myButton2"
         android:layout_marginTop="0dp"
         android:onClick="openSignup"
-        android:text="signup"
+        android:text="cancel"
         app:layout_constraintEnd_toEndOf="@id/guideline3"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="@id/guideline2"
